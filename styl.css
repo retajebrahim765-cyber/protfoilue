@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(83, 124, 182);
+    width: 100%;
+    position:fixed;
+    display: flex;
+    justify-content:space-around;
+    align-items:center;
+    font-family: "Sofia", sans-serif;
+    font-size: 40px;
+    text-shadow: 3px 3px 3px #b9b9b9;
+    
+}
+
+.logo{
+    color:white;
+    font-size: 70px;
+    font-weight: 500;
+    
+}
+
+.item{
+    color:white;
+    font-size: 50px;
+    font-weight: 500;
+    padding: 30px;
+
+}
+
+.item:hover{
+    color:rgb(41, 56, 132)
+
+}
+
+section{
+    padding: 200px;
+}
+
+.main{
+    background:url("https://i.pinimg.com/1200x/0a/cc/58/0acc58dd46ae66b5ddabb4d92be67d7f.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+ }
+ .main h2{
+    color: rgb(255, 255, 255);
+    font-size: 66px;
+    font-weight: bolder;
+   
+    
+ }
+
+ .main h3{
+    color: rgb(247, 247, 238);
+    font-size: 30px;
+   
+ }
+
+ .button1{
+    color: white;
+    background-color: rgb(102, 150, 240);
+    font-size: 30px;
+    padding: 20px;
+    border-radius:90px;
+    margin: 33px;
+    transition:.7s;
+ }
+
+ .button1:hover{
+    background-color: rgb(38, 65, 109);
+    transform: scale(1.1);
+
+ }
+
+ .myicons{
+     color:white;
+    font-size: 25px; 
+    margin-right: 5px;
+ }
+
+ .title{
+    font-size: 50px;
+    color: rgb(252, 252, 255);
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    font-family: "Sofia", sans-serif;
+   
+    
+ }
+
+ .content{
+    display: flex;
+    justify-content:space-between;
+ }
+
+ 
+ .card{
+    background-color: rgb(83, 124, 182);
+    border-radius: 20px;
+    padding: 80px;
+    justify-content: 50px;
+    transition: .7s;
+    margin: 20px;
+    height:100px;
+    width:400px;
+    justify-content:center;
+
+ }
+
+ .card:hover{
+   background-color:rgb(41, 56, 132) ;
+   transform: scale(1.1);
+   color: white;
+    
+ }
+
+ .card i{
+   font-size: 40px;
+   color: rgb(14, 1, 1);
+   
+
+ }
+
+
+
